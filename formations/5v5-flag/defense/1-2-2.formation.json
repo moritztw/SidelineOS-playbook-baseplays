@@ -1,0 +1,14 @@
+{
+  "schema": "sidelineos-formation/v1",
+  "id": "5v5-flag-defense-1-2-2",
+  "format": "5v5 flag",
+  "side": "defense",
+  "name": "1-2-2",
+  "players": [
+    ["R", 0, 7],
+    ["C", -9.5, 5],
+    ["C", 9.5, 5],
+    ["FS", -6, 12],
+    ["SS", 6, 10]
+  ]
+}

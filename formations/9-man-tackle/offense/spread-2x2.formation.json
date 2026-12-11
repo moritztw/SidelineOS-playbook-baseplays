@@ -1,0 +1,18 @@
+{
+  "schema": "sidelineos-formation/v1",
+  "id": "9-man-tackle-offense-spread-2x2",
+  "format": "9-man tackle",
+  "side": "offense",
+  "name": "Spread 2x2",
+  "players": [
+    ["LT", -2, 0.5],
+    ["C", 0, 0.5],
+    ["RT", 2, 0.5],
+    ["X", -15, 0.5],
+    ["H", -9.5, 1.5],
+    ["Y", 9.5, 1.5],
+    ["Z", 15, 0.5],
+    ["QB", 0, 5],
+    ["RB", 2, 5]
+  ]
+}

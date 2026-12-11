@@ -1,0 +1,14 @@
+{
+  "schema": "sidelineos-formation/v1",
+  "id": "5v5-flag-offense-trips-right",
+  "format": "5v5 flag",
+  "side": "offense",
+  "name": "Trips Right",
+  "players": [
+    ["C", 0, 0.5],
+    ["H", 4, 1.5],
+    ["Y", 8, 1.5],
+    ["Z", 12, 0.5],
+    ["QB", 0, 5]
+  ]
+}

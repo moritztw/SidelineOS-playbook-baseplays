@@ -1,0 +1,14 @@
+{
+  "schema": "sidelineos-formation/v1",
+  "id": "5v5-flag-offense-i-formation",
+  "format": "5v5 flag",
+  "side": "offense",
+  "name": "I-Formation",
+  "players": [
+    ["C", 0, 0.5],
+    ["X", -11.5, 0.5],
+    ["Z", 11.5, 1.5],
+    ["QB", 0, 1.8],
+    ["RB", 0, 5.5]
+  ]
+}

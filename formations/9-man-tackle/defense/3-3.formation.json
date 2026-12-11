@@ -1,0 +1,18 @@
+{
+  "schema": "sidelineos-formation/v1",
+  "id": "9-man-tackle-defense-3-3",
+  "format": "9-man tackle",
+  "side": "defense",
+  "name": "3-3",
+  "players": [
+    ["E", 5.5, 1],
+    ["DT", -3, 1],
+    ["NT", 0, 1],
+    ["DE", 3, 1],
+    ["W", -5.5, 1],
+    ["M", 0, 5],
+    ["C", -14.5, 7],
+    ["C", 14.5, 7],
+    ["FS", 0, 12]
+  ]
+}

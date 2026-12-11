@@ -1,0 +1,327 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-11T12:42:54.598Z",
+  "repository": "moritztw/sidelineos-playbook-baseplays",
+  "formations": [
+    {
+      "id": "11-man-tackle-offense-spread-2x2",
+      "name": "Spread 2x2",
+      "format": "11-man tackle",
+      "side": "offense",
+      "version": "1.0.0",
+      "descriptionDe": "11-Man Shotgun-Spread mit je 2 Receivern links und rechts (2x2) sowie RB neben dem QB.",
+      "descriptionEn": "11-Man Shotgun Spread with 2 receivers on each side (2x2) and offset RB.",
+      "tags": [
+        "11-man-tackle",
+        "offense",
+        "shotgun",
+        "spread",
+        "2x2"
+      ],
+      "path": "formations/11-man-tackle/offense/spread-2x2.formation.json",
+      "sha256": "2a4df3b48e3d28ced06e9727740adfff03c042f7f40da803a857d17713615e34"
+    },
+    {
+      "id": "11-man-tackle-offense-trips-right",
+      "name": "Trips Right",
+      "format": "11-man tackle",
+      "side": "offense",
+      "version": "1.0.0",
+      "descriptionDe": "11-Man Shotgun-Trips mit 3 Receivern rechts (H, Y, Z), X isoliert links und RB neben dem QB.",
+      "descriptionEn": "11-Man Shotgun Trips Right with 3 receivers right (H, Y, Z), isolated X left, and offset RB.",
+      "tags": [
+        "11-man-tackle",
+        "offense",
+        "shotgun",
+        "trips"
+      ],
+      "path": "formations/11-man-tackle/offense/trips-right.formation.json",
+      "sha256": "fe49ee55f8f9733ab013ec611b0c89035c6dd0095de840c7672887e5e30f787d"
+    },
+    {
+      "id": "11-man-tackle-offense-i-formation",
+      "name": "I-Formation",
+      "format": "11-man tackle",
+      "side": "offense",
+      "version": "1.0.0",
+      "descriptionDe": "Klassische 11-Man Under-Center I-Formation mit Inline-TE (Y), Fullback (H) und Tailback (RB) in der I-Achse.",
+      "descriptionEn": "Classic 11-Man Under-Center I-Formation with inline TE (Y), fullback (H), and tailback (RB) aligned behind QB.",
+      "tags": [
+        "11-man-tackle",
+        "offense",
+        "under-center",
+        "i-formation",
+        "run"
+      ],
+      "path": "formations/11-man-tackle/offense/i-formation.formation.json",
+      "sha256": "a917dc71ab72f1c3257502457c9249344febf451f453d4663baddc28ebf9e8d4"
+    },
+    {
+      "id": "11-man-tackle-offense-empty",
+      "name": "Empty",
+      "format": "11-man tackle",
+      "side": "offense",
+      "version": "1.0.0",
+      "descriptionDe": "11-Man Shotgun Empty (3x2) mit ausgelöstem RB im linken Slot und 5 Passempfängern.",
+      "descriptionEn": "11-Man Shotgun Empty (3x2) with RB flexed to the left slot and 5 eligible receivers.",
+      "tags": [
+        "11-man-tackle",
+        "offense",
+        "shotgun",
+        "empty",
+        "pass"
+      ],
+      "path": "formations/11-man-tackle/offense/empty.formation.json",
+      "sha256": "0d7935283d75f5e56340e93e0dcee83816fe7dd13c925091a27deae2425186e8"
+    },
+    {
+      "id": "9-man-tackle-offense-spread-2x2",
+      "name": "Spread 2x2",
+      "format": "9-man tackle",
+      "side": "offense",
+      "version": "1.0.0",
+      "descriptionDe": "9-Man Shotgun-Spread (3er-OL) mit je 2 Receivern links und rechts auf dem 40-Yard-Feld.",
+      "descriptionEn": "9-Man Shotgun Spread (3-man OL) with 2 receivers on each side on the 40-yard field.",
+      "tags": [
+        "9-man-tackle",
+        "offense",
+        "shotgun",
+        "spread",
+        "2x2"
+      ],
+      "path": "formations/9-man-tackle/offense/spread-2x2.formation.json",
+      "sha256": "bbb6b4f247846cf3c9d8a7eec243255692f0b54824b5b2ad2ed4e7047c104420"
+    },
+    {
+      "id": "9-man-tackle-offense-trips-right",
+      "name": "Trips Right",
+      "format": "9-man tackle",
+      "side": "offense",
+      "version": "1.0.0",
+      "descriptionDe": "9-Man Shotgun-Trips rechts (H, Y, Z) mit 3er-OL, X isoliert links und RB neben dem QB.",
+      "descriptionEn": "9-Man Shotgun Trips Right (H, Y, Z) with 3-man OL, isolated X left, and offset RB.",
+      "tags": [
+        "9-man-tackle",
+        "offense",
+        "shotgun",
+        "trips"
+      ],
+      "path": "formations/9-man-tackle/offense/trips-right.formation.json",
+      "sha256": "a997449037d53a24083b6caa6ad2f18e4946d51c8b3aa15e5123c829ecb81fc4"
+    },
+    {
+      "id": "9-man-tackle-offense-i-formation",
+      "name": "I-Formation",
+      "format": "9-man tackle",
+      "side": "offense",
+      "version": "1.0.0",
+      "descriptionDe": "9-Man Under-Center I-Formation (3er-OL + Inline-TE Y) mit Fullback (H) und Tailback (RB).",
+      "descriptionEn": "9-Man Under-Center I-Formation (3-man OL + inline TE Y) with fullback (H) and tailback (RB).",
+      "tags": [
+        "9-man-tackle",
+        "offense",
+        "under-center",
+        "i-formation",
+        "run"
+      ],
+      "path": "formations/9-man-tackle/offense/i-formation.formation.json",
+      "sha256": "ce3551595d4b4b5723db3705b9d49d930a0c2172cc65178e67022e8313797355"
+    },
+    {
+      "id": "9-man-tackle-offense-empty",
+      "name": "Empty",
+      "format": "9-man tackle",
+      "side": "offense",
+      "version": "1.0.0",
+      "descriptionDe": "9-Man Shotgun Empty (3x2) mit 3er-OL und ausgelöstem RB im linken Slot.",
+      "descriptionEn": "9-Man Shotgun Empty (3x2) with 3-man OL and RB flexed to the left slot.",
+      "tags": [
+        "9-man-tackle",
+        "offense",
+        "shotgun",
+        "empty",
+        "pass"
+      ],
+      "path": "formations/9-man-tackle/offense/empty.formation.json",
+      "sha256": "b22f4b91491b89afef1efaf10436a7cc696402f037457bf6570e6b52d1a7c079"
+    },
+    {
+      "id": "5v5-flag-offense-spread",
+      "name": "Spread",
+      "format": "5v5 flag",
+      "side": "offense",
+      "version": "1.0.0",
+      "descriptionDe": "5v5 Flag Shotgun-Spread mit X/Z breit außen, Center in der Mitte und RB neben dem QB.",
+      "descriptionEn": "5v5 Flag Shotgun Spread with wideouts X/Z, Center on ball, and offset RB beside QB.",
+      "tags": [
+        "5v5-flag",
+        "offense",
+        "shotgun",
+        "spread"
+      ],
+      "path": "formations/5v5-flag/offense/spread.formation.json",
+      "sha256": "8ce2b48538897ca265df7a3cf0c431e59583d12b53564a37ac53d468b6522bb3"
+    },
+    {
+      "id": "5v5-flag-offense-trips-right",
+      "name": "Trips Right",
+      "format": "5v5 flag",
+      "side": "offense",
+      "version": "1.0.0",
+      "descriptionDe": "5v5 Flag Trips Right mit 3 Receivern rechts (H, Y, Z), Center in der Mitte und Shotgun-QB.",
+      "descriptionEn": "5v5 Flag Trips Right with 3 receivers right (H, Y, Z), Center on ball, and Shotgun QB.",
+      "tags": [
+        "5v5-flag",
+        "offense",
+        "shotgun",
+        "trips"
+      ],
+      "path": "formations/5v5-flag/offense/trips-right.formation.json",
+      "sha256": "0011051750216d4413687d6d2390439431b08c3e7fc665ac76cc0e4e2ba645a1"
+    },
+    {
+      "id": "5v5-flag-offense-i-formation",
+      "name": "I-Formation",
+      "format": "5v5 flag",
+      "side": "offense",
+      "version": "1.0.0",
+      "descriptionDe": "5v5 Flag Under-Center I-Formation mit RB direkt hinter dem QB sowie X und Z außen.",
+      "descriptionEn": "5v5 Flag Under-Center I-Formation with RB aligned behind QB and wideouts X/Z.",
+      "tags": [
+        "5v5-flag",
+        "offense",
+        "under-center",
+        "i-formation"
+      ],
+      "path": "formations/5v5-flag/offense/i-formation.formation.json",
+      "sha256": "22d32767b6694c36691c553911de3039be8a237d599fb43841bc9f8913568ea5"
+    },
+    {
+      "id": "5v5-flag-offense-empty",
+      "name": "Empty",
+      "format": "5v5 flag",
+      "side": "offense",
+      "version": "1.0.0",
+      "descriptionDe": "5v5 Flag Shotgun Empty (2x1) mit leerem Backfield und 4 anspielbaren Zielen (X, C, Y, Z).",
+      "descriptionEn": "5v5 Flag Shotgun Empty (2x1) with empty backfield and 4 eligible receivers (X, C, Y, Z).",
+      "tags": [
+        "5v5-flag",
+        "offense",
+        "shotgun",
+        "empty",
+        "pass"
+      ],
+      "path": "formations/5v5-flag/offense/empty.formation.json",
+      "sha256": "e2722d00e669f824a579415dd4e57b034a37563aae41fc588ffd7d1f972b4c9f"
+    },
+    {
+      "id": "11-man-tackle-defense-4-3",
+      "name": "4-3",
+      "format": "11-man tackle",
+      "side": "defense",
+      "version": "1.0.0",
+      "descriptionDe": "Klassische 11-Man 4-3 Basis-Defense mit 4 Down-Linemen (E, T, T, E), 3 Linebackern (W, M, S) und 2-High-Safety-Shell.",
+      "descriptionEn": "Classic 11-Man 4-3 base defense with 4 down linemen (E, T, T, E), 3 linebackers (W, M, S), and 2-high safety shell.",
+      "tags": [
+        "11-man-tackle",
+        "defense",
+        "4-3",
+        "even-front",
+        "base"
+      ],
+      "path": "formations/11-man-tackle/defense/4-3.formation.json",
+      "sha256": "0f62d184647b9f281cd224c6e3a3449bf3d616ad83199affa6b49015cf876cdc"
+    },
+    {
+      "id": "11-man-tackle-defense-3-4",
+      "name": "3-4",
+      "format": "11-man tackle",
+      "side": "defense",
+      "version": "1.0.0",
+      "descriptionDe": "11-Man 3-4 Basis-Defense mit 3 Down-Linemen (DT, NT, DE), 2 Edge-Linebackern (W, E) an der LOS, 2 ILBs (M, S) und 2-High-Safeties.",
+      "descriptionEn": "11-Man 3-4 base defense with 3 down linemen (DT, NT, DE), 2 edge backers (W, E) on the LOS, 2 ILBs (M, S), and 2-high safeties.",
+      "tags": [
+        "11-man-tackle",
+        "defense",
+        "3-4",
+        "odd-front",
+        "base"
+      ],
+      "path": "formations/11-man-tackle/defense/3-4.formation.json",
+      "sha256": "4fca04067bd829da281c9d3f95d47264ee16b39ddd5ddf78e1ad31f25735bcd7"
+    },
+    {
+      "id": "9-man-tackle-defense-4-2",
+      "name": "4-2",
+      "format": "9-man tackle",
+      "side": "defense",
+      "version": "1.0.0",
+      "descriptionDe": "9-Man 4-2 Basis-Defense (Übertragung der 4-3) mit 4 Down-Linemen, 2 Linebackern (W, S), 2 Cornerbacks und 1 Free Safety.",
+      "descriptionEn": "9-Man 4-2 base defense (adapted from 4-3) with 4 down linemen, 2 linebackers (W, S), 2 cornerbacks, and 1 free safety.",
+      "tags": [
+        "9-man-tackle",
+        "defense",
+        "4-2",
+        "even-front",
+        "base"
+      ],
+      "path": "formations/9-man-tackle/defense/4-2.formation.json",
+      "sha256": "85e3d1a75a263069f5622bde5f8c15650645292d4296049e794ca9c825f2dce4"
+    },
+    {
+      "id": "9-man-tackle-defense-3-3",
+      "name": "3-3",
+      "format": "9-man tackle",
+      "side": "defense",
+      "version": "1.0.0",
+      "descriptionDe": "9-Man 3-3 Basis-Defense (Übertragung der 3-4) mit 3 Down-Linemen (DT, NT, DE), 2 Edges (W, E) an der LOS, 1 MLB (M) und 3 DBs.",
+      "descriptionEn": "9-Man 3-3 base defense (adapted from 3-4) with 3 down linemen (DT, NT, DE), 2 edges (W, E) on the LOS, 1 MLB (M), and 3 DBs.",
+      "tags": [
+        "9-man-tackle",
+        "defense",
+        "3-3",
+        "odd-front",
+        "base"
+      ],
+      "path": "formations/9-man-tackle/defense/3-3.formation.json",
+      "sha256": "cd0ad0b7aad528430195a55260caf668cc5d139574001c2ed358eed4650a5edf"
+    },
+    {
+      "id": "5v5-flag-defense-1-2-2",
+      "name": "1-2-2",
+      "format": "5v5 flag",
+      "side": "defense",
+      "version": "1.0.0",
+      "descriptionDe": "5v5 Flag 1-2-2 Basis-Defense (Übertragung der 4-3) mit Rusher an der 7-Yard-Linie, 2 Cornerbacks und 2-High-Safety-Shell (FS, SS).",
+      "descriptionEn": "5v5 Flag 1-2-2 base defense (adapted from 4-3) with 7-yard rusher, 2 corners, and 2-high safety shell (FS, SS).",
+      "tags": [
+        "5v5-flag",
+        "defense",
+        "1-2-2",
+        "2-high",
+        "base"
+      ],
+      "path": "formations/5v5-flag/defense/1-2-2.formation.json",
+      "sha256": "a146fb4b6fd948e704fd580043b6f84b9bf797747575a347be917e4659606627"
+    },
+    {
+      "id": "5v5-flag-defense-1-3-1",
+      "name": "1-3-1",
+      "format": "5v5 flag",
+      "side": "defense",
+      "version": "1.0.0",
+      "descriptionDe": "5v5 Flag 1-3-1 Basis-Defense (Übertragung der 3-4) mit Rusher an der 7-Yard-Linie, 3 Underneath-Verteidigern (W, M, S) und 1 Free Safety.",
+      "descriptionEn": "5v5 Flag 1-3-1 base defense (adapted from 3-4) with 7-yard rusher, 3 underneath defenders (W, M, S), and 1 deep free safety.",
+      "tags": [
+        "5v5-flag",
+        "defense",
+        "1-3-1",
+        "1-high",
+        "base"
+      ],
+      "path": "formations/5v5-flag/defense/1-3-1.formation.json",
+      "sha256": "3d07a0883c790eafcb6ffef363901d1fee3c3ad91b996fa2383a5514e0fe90a3"
+    }
+  ],
+  "plays": []
+}

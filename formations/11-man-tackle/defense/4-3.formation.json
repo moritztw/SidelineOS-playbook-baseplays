@@ -1,0 +1,20 @@
+{
+  "schema": "sidelineos-formation/v1",
+  "id": "11-man-tackle-defense-4-3",
+  "format": "11-man tackle",
+  "side": "defense",
+  "name": "4-3",
+  "players": [
+    ["E", -3.5, 1],
+    ["T", -1, 1],
+    ["T", 1.5, 1],
+    ["E", 4, 1],
+    ["W", -4, 5],
+    ["M", 0, 5],
+    ["S", 4.5, 5],
+    ["C", -19, 7],
+    ["C", 19, 7],
+    ["FS", -6, 12],
+    ["SS", 6, 10]
+  ]
+}

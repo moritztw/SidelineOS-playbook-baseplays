@@ -1,0 +1,6 @@
+{
+  "name": "SidelineOS Playbook Baseplays",
+  "description": "Repository-Katalog, Validator und interaktive Spielfeld-Vorschau für SidelineOS-playbook-baseplays (11-Man Tackle, 9-Man Tackle, 5v5 Flag).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
