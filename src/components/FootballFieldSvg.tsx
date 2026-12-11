@@ -117,7 +117,14 @@ export const FootballFieldSvg: React.FC<FootballFieldSvgProps> = ({
           ) : null}
         </div>
         <div className="text-xs font-mono tabular-nums text-slate-500">
-          {players.length} / {spec.players} Spieler
+          {(() => {
+            const offCount = players.filter((p) => p.side === 'offense').length;
+            const defCount = players.filter((p) => p.side === 'defense').length;
+            if (offCount > 0 && defCount > 0) {
+              return `${offCount} Off · ${defCount} Def`;
+            }
+            return `${players.length} / ${spec.players} Spieler`;
+          })()}
         </div>
       </div>
 

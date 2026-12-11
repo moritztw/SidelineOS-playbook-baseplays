@@ -112,6 +112,7 @@ export interface PlayRoute {
   kind: 'pass' | 'block' | 'zone' | 'motion' | string;
   name?: string;
   depthYards?: number;
+  direction?: string;
   blockDirection?: string;
   centerX?: number;
   centerY?: number;

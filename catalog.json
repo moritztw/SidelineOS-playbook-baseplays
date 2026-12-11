@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T12:42:54.598Z",
+  "generatedAt": "2026-12-11T12:52:20.693Z",
   "repository": "moritztw/sidelineos-playbook-baseplays",
   "formations": [
     {
@@ -54,7 +54,7 @@
         "run"
       ],
       "path": "formations/11-man-tackle/offense/i-formation.formation.json",
-      "sha256": "a917dc71ab72f1c3257502457c9249344febf451f453d4663baddc28ebf9e8d4"
+      "sha256": "e6370283d4ecc3629baa9144bb657a0c5f77ba44e65d837cdf2cd2378738b2cd"
     },
     {
       "id": "11-man-tackle-offense-empty",
@@ -125,7 +125,7 @@
         "run"
       ],
       "path": "formations/9-man-tackle/offense/i-formation.formation.json",
-      "sha256": "ce3551595d4b4b5723db3705b9d49d930a0c2172cc65178e67022e8313797355"
+      "sha256": "12b327d0032a4d31fdb3b2e27d72e5d31112965955c85ebee89dc320f0ec641c"
     },
     {
       "id": "9-man-tackle-offense-empty",
@@ -194,7 +194,7 @@
         "i-formation"
       ],
       "path": "formations/5v5-flag/offense/i-formation.formation.json",
-      "sha256": "22d32767b6694c36691c553911de3039be8a237d599fb43841bc9f8913568ea5"
+      "sha256": "22bcf8bd5d9cd60fbe2d434a49bcb3d8d697885080ede4d9d7c276661dd19d6c"
     },
     {
       "id": "5v5-flag-offense-empty",
@@ -323,5 +323,246 @@
       "sha256": "3d07a0883c790eafcb6ffef363901d1fee3c3ad91b996fa2383a5514e0fe90a3"
     }
   ],
-  "plays": []
+  "plays": [
+    {
+      "id": "11-man-tackle-offense-spread-2x2-slant-flat",
+      "name": "Spread 2x2 — Slant / Flat",
+      "format": "11-man tackle",
+      "side": "offense",
+      "formation": "Spread 2x2",
+      "playType": "pass",
+      "version": "1.0.0",
+      "descriptionDe": "Quick-Game Slant/Flat-Konzept mit Backside-Hitch aus Spread 2x2 (11-man tackle).",
+      "descriptionEn": "Quick-game Slant/Flat concept with backside Hitch from Spread 2x2 (11-man tackle).",
+      "tags": [
+        "pass",
+        "quick-game",
+        "slant-flat",
+        "11-man-tackle",
+        "spread-2x2"
+      ],
+      "path": "plays/11-man-tackle/offense/spread-2x2-slant-flat.play.md",
+      "sha256": "c5687ad4cd2aaa6721219b9e2e1ce3a81552e4aeacaa5c5252d95f5fd0ebdc90"
+    },
+    {
+      "id": "11-man-tackle-offense-trips-right-slant-flat",
+      "name": "Trips Right — Slant / Flat",
+      "format": "11-man tackle",
+      "side": "offense",
+      "formation": "Trips Right",
+      "playType": "pass",
+      "version": "1.0.0",
+      "descriptionDe": "Quick-Game Slant/Flat-Konzept mit Backside-Hitch aus Trips Right (11-man tackle).",
+      "descriptionEn": "Quick-game Slant/Flat concept with backside Hitch from Trips Right (11-man tackle).",
+      "tags": [
+        "pass",
+        "quick-game",
+        "slant-flat",
+        "11-man-tackle",
+        "trips-right"
+      ],
+      "path": "plays/11-man-tackle/offense/trips-right-slant-flat.play.md",
+      "sha256": "a8cd7646340df99ff2ee0cd88501a685045f28f165c98a47cc1ff99990324c1b"
+    },
+    {
+      "id": "11-man-tackle-offense-i-formation-slant-flat",
+      "name": "I-Formation — Slant / Flat",
+      "format": "11-man tackle",
+      "side": "offense",
+      "formation": "I-Formation",
+      "playType": "pass",
+      "version": "1.0.0",
+      "descriptionDe": "Quick-Game Slant/Flat-Konzept mit Backside-Hitch aus I-Formation (11-man tackle).",
+      "descriptionEn": "Quick-game Slant/Flat concept with backside Hitch from I-Formation (11-man tackle).",
+      "tags": [
+        "pass",
+        "quick-game",
+        "slant-flat",
+        "11-man-tackle",
+        "i-formation"
+      ],
+      "path": "plays/11-man-tackle/offense/i-formation-slant-flat.play.md",
+      "sha256": "1f42498a0959956477994498e85fe2ca392d24fee496a399784e6c7d63263672"
+    },
+    {
+      "id": "11-man-tackle-offense-empty-slant-flat",
+      "name": "Empty — Slant / Flat",
+      "format": "11-man tackle",
+      "side": "offense",
+      "formation": "Empty",
+      "playType": "pass",
+      "version": "1.0.0",
+      "descriptionDe": "Quick-Game Slant/Flat-Konzept mit Backside-Hitch aus Empty (11-man tackle).",
+      "descriptionEn": "Quick-game Slant/Flat concept with backside Hitch from Empty (11-man tackle).",
+      "tags": [
+        "pass",
+        "quick-game",
+        "slant-flat",
+        "11-man-tackle",
+        "empty"
+      ],
+      "path": "plays/11-man-tackle/offense/empty-slant-flat.play.md",
+      "sha256": "ccd1707ef500057fc0432a47ff8f440f91f22bcbaa23337942d5c543ef522154"
+    },
+    {
+      "id": "9-man-tackle-offense-spread-2x2-slant-flat",
+      "name": "Spread 2x2 — Slant / Flat",
+      "format": "9-man tackle",
+      "side": "offense",
+      "formation": "Spread 2x2",
+      "playType": "pass",
+      "version": "1.0.0",
+      "descriptionDe": "Quick-Game Slant/Flat-Konzept mit Backside-Hitch aus Spread 2x2 (9-man tackle).",
+      "descriptionEn": "Quick-game Slant/Flat concept with backside Hitch from Spread 2x2 (9-man tackle).",
+      "tags": [
+        "pass",
+        "quick-game",
+        "slant-flat",
+        "9-man-tackle",
+        "spread-2x2"
+      ],
+      "path": "plays/9-man-tackle/offense/spread-2x2-slant-flat.play.md",
+      "sha256": "fcccae33b29eb0aaa315923394e19bb9420752fbcad45bf69a35466f7cc24df2"
+    },
+    {
+      "id": "9-man-tackle-offense-trips-right-slant-flat",
+      "name": "Trips Right — Slant / Flat",
+      "format": "9-man tackle",
+      "side": "offense",
+      "formation": "Trips Right",
+      "playType": "pass",
+      "version": "1.0.0",
+      "descriptionDe": "Quick-Game Slant/Flat-Konzept mit Backside-Hitch aus Trips Right (9-man tackle).",
+      "descriptionEn": "Quick-game Slant/Flat concept with backside Hitch from Trips Right (9-man tackle).",
+      "tags": [
+        "pass",
+        "quick-game",
+        "slant-flat",
+        "9-man-tackle",
+        "trips-right"
+      ],
+      "path": "plays/9-man-tackle/offense/trips-right-slant-flat.play.md",
+      "sha256": "7767eb5d843c6872984afdca44ca1e220acd2059bb1d535f8b36fb9a669a5653"
+    },
+    {
+      "id": "9-man-tackle-offense-i-formation-slant-flat",
+      "name": "I-Formation — Slant / Flat",
+      "format": "9-man tackle",
+      "side": "offense",
+      "formation": "I-Formation",
+      "playType": "pass",
+      "version": "1.0.0",
+      "descriptionDe": "Quick-Game Slant/Flat-Konzept mit Backside-Hitch aus I-Formation (9-man tackle).",
+      "descriptionEn": "Quick-game Slant/Flat concept with backside Hitch from I-Formation (9-man tackle).",
+      "tags": [
+        "pass",
+        "quick-game",
+        "slant-flat",
+        "9-man-tackle",
+        "i-formation"
+      ],
+      "path": "plays/9-man-tackle/offense/i-formation-slant-flat.play.md",
+      "sha256": "f6b8a5a8e06bd192e84c95bfe6cef8489f2d1baa31dc1e9f883ab7ce253d7e2a"
+    },
+    {
+      "id": "9-man-tackle-offense-empty-slant-flat",
+      "name": "Empty — Slant / Flat",
+      "format": "9-man tackle",
+      "side": "offense",
+      "formation": "Empty",
+      "playType": "pass",
+      "version": "1.0.0",
+      "descriptionDe": "Quick-Game Slant/Flat-Konzept mit Backside-Hitch aus Empty (9-man tackle).",
+      "descriptionEn": "Quick-game Slant/Flat concept with backside Hitch from Empty (9-man tackle).",
+      "tags": [
+        "pass",
+        "quick-game",
+        "slant-flat",
+        "9-man-tackle",
+        "empty"
+      ],
+      "path": "plays/9-man-tackle/offense/empty-slant-flat.play.md",
+      "sha256": "bd7b85ad64f9ee0afe1b59145a8d40d21b974c10b4cbd3ba8a9dfc31231a5346"
+    },
+    {
+      "id": "5v5-flag-offense-spread-slant-flat",
+      "name": "Spread — Slant / Flat",
+      "format": "5v5 flag",
+      "side": "offense",
+      "formation": "Spread",
+      "playType": "pass",
+      "version": "1.0.0",
+      "descriptionDe": "Quick-Game Slant/Flat-Konzept mit Backside-Hitch aus Spread (5v5 flag).",
+      "descriptionEn": "Quick-game Slant/Flat concept with backside Hitch from Spread (5v5 flag).",
+      "tags": [
+        "pass",
+        "quick-game",
+        "slant-flat",
+        "5v5-flag",
+        "spread"
+      ],
+      "path": "plays/5v5-flag/offense/spread-slant-flat.play.md",
+      "sha256": "96f82077fb5c23cdd2868db0323afff7717eb70a67855ead75f034afcb53cce1"
+    },
+    {
+      "id": "5v5-flag-offense-trips-right-slant-flat",
+      "name": "Trips Right — Slant / Flat",
+      "format": "5v5 flag",
+      "side": "offense",
+      "formation": "Trips Right",
+      "playType": "pass",
+      "version": "1.0.0",
+      "descriptionDe": "Quick-Game Slant/Flat-Konzept mit Backside-Hitch aus Trips Right (5v5 flag).",
+      "descriptionEn": "Quick-game Slant/Flat concept with backside Hitch from Trips Right (5v5 flag).",
+      "tags": [
+        "pass",
+        "quick-game",
+        "slant-flat",
+        "5v5-flag",
+        "trips-right"
+      ],
+      "path": "plays/5v5-flag/offense/trips-right-slant-flat.play.md",
+      "sha256": "3a4e458a403e2314e768b33c1d6629fcc98672120709bef2b9c56cb6826ac463"
+    },
+    {
+      "id": "5v5-flag-offense-i-formation-slant-flat",
+      "name": "I-Formation — Slant / Flat",
+      "format": "5v5 flag",
+      "side": "offense",
+      "formation": "I-Formation",
+      "playType": "pass",
+      "version": "1.0.0",
+      "descriptionDe": "Quick-Game Slant/Flat-Konzept mit Backside-Hitch aus I-Formation (5v5 flag).",
+      "descriptionEn": "Quick-game Slant/Flat concept with backside Hitch from I-Formation (5v5 flag).",
+      "tags": [
+        "pass",
+        "quick-game",
+        "slant-flat",
+        "5v5-flag",
+        "i-formation"
+      ],
+      "path": "plays/5v5-flag/offense/i-formation-slant-flat.play.md",
+      "sha256": "5badec419d8ea36b4d01482e7fda6314b0754552ede1115ec1ba48cab448101e"
+    },
+    {
+      "id": "5v5-flag-offense-empty-slant-flat",
+      "name": "Empty — Slant / Flat",
+      "format": "5v5 flag",
+      "side": "offense",
+      "formation": "Empty",
+      "playType": "pass",
+      "version": "1.0.0",
+      "descriptionDe": "Quick-Game Slant/Flat-Konzept mit Backside-Hitch aus Empty (5v5 flag).",
+      "descriptionEn": "Quick-game Slant/Flat concept with backside Hitch from Empty (5v5 flag).",
+      "tags": [
+        "pass",
+        "quick-game",
+        "slant-flat",
+        "5v5-flag",
+        "empty"
+      ],
+      "path": "plays/5v5-flag/offense/empty-slant-flat.play.md",
+      "sha256": "40460f7ef974aa343775636bac521a97d8da440cd83f9f1bf4ae6b91bb926155"
+    }
+  ]
 }
